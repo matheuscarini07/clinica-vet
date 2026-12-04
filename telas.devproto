@@ -9,7 +9,7 @@
 			"x": -30,
 			"y": 34,
 			"w": 1440,
-			"h": 1613,
+			"h": 2810,
 			"fill": "#FFFFFF",
 			"radius": 0,
 			"opacity": 1,
@@ -22,9 +22,52 @@
 					"type": "rect",
 					"name": "Retângulo 2",
 					"x": -58,
-					"y": 41,
+					"y": 33,
 					"w": 1495,
-					"h": 760,
+					"h": 768,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {
+						"blur": 0
+					},
+					"fills": [
+						{
+							"id": "legacy-fill-zlmjfgb",
+							"type": "solid",
+							"color": "#ffffff",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "5cwf0fm",
+					"type": "rect",
+					"name": "Retângulo 2 (cópia)",
+					"x": -62,
+					"y": 2453,
+					"w": 1495,
+					"h": 768,
 					"opacity": 1,
 					"rotation": 0,
 					"visible": true,
@@ -51,7 +94,7 @@
 						{
 							"id": "legacy-fill-zlmjfgb",
 							"type": "solid",
-							"color": "#008044",
+							"color": "#ffffff",
 							"opacity": 1,
 							"visible": true,
 							"blend": ""
@@ -128,7 +171,17 @@
 						"color": "#0D99FF",
 						"offset": 0
 					},
-					"filters": {}
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-w3e7vc9",
+							"type": "solid",
+							"color": "#ffffff",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
 				},
 				{
 					"id": "x724chs",
@@ -159,7 +212,17 @@
 						"color": "#0D99FF",
 						"offset": 0
 					},
-					"filters": {}
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-x724chs",
+							"type": "solid",
+							"color": "#ffffff",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
 				},
 				{
 					"id": "lv2789e",
@@ -190,7 +253,17 @@
 						"color": "#0D99FF",
 						"offset": 0
 					},
-					"filters": {}
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-lv2789e",
+							"type": "solid",
+							"color": "#ffffff",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
 				},
 				{
 					"id": "hdfofhu",
@@ -202,6 +275,30 @@
 					"y": 93,
 					"w": 112,
 					"h": 102,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "6zqvczi",
+					"type": "image",
+					"name": "Logo de clínica veterinária Pata & Focinho.png (cópia)",
+					"src": "imagens/Logo de clínica veterinária Pata & Focinho.png",
+					"fit": "cover",
+					"x": 12,
+					"y": 2508,
+					"w": 306,
+					"h": 278,
 					"radius": 0,
 					"opacity": 1,
 					"rotation": 0,
@@ -368,7 +465,7 @@
 					"name": "Golden retriever em fundo transparente.png",
 					"src": "imagens/Golden retriever em fundo transparente.png",
 					"fit": "cover",
-					"x": 300,
+					"x": 360,
 					"y": 216,
 					"w": 1113,
 					"h": 582,
@@ -463,6 +560,289 @@
 					"filters": {
 						"blur": 35
 					}
+				},
+				{
+					"id": "vasyocy",
+					"type": "text",
+					"name": "Texto 5",
+					"text": "Dr. Rafael Mendes\n\nAtende cães e gatos em consultas de rotina e acompanha a saúde dos pets em cada fase da vida",
+					"x": 61,
+					"y": 1385,
+					"w": 362,
+					"h": 238,
+					"fontSize": 25,
+					"fontWeight": 400,
+					"fontFamily": "Inter",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "vwt2xqm",
+					"type": "text",
+					"name": "Texto 5 (cópia)",
+					"text": "Dra. Camila Almeida\n\nCuida da vacinação e orienta os tutores sobre alimentação e prevenção de doenças",
+					"x": 531,
+					"y": 1385,
+					"w": 362,
+					"h": 238,
+					"fontSize": 25,
+					"fontWeight": 400,
+					"fontFamily": "Inter",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "vjwwmyx",
+					"type": "text",
+					"name": "Texto 5 (cópia) (cópia)",
+					"text": "Dr. André Ribeiro\n\nAcompanha pets idosos e orienta as famílias sobre os cuidados para manter o conforto no dia-dia",
+					"x": 991,
+					"y": 1385,
+					"w": 362,
+					"h": 238,
+					"fontSize": 25,
+					"fontWeight": 400,
+					"fontFamily": "Inter",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "mnz0vc8",
+					"type": "text",
+					"name": "Texto 8",
+					"text": "Nossa localização:",
+					"x": 372,
+					"y": 1712,
+					"w": 662,
+					"h": 97,
+					"fontSize": 70,
+					"fontWeight": 700,
+					"fontFamily": "Inter",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "kucwy1g",
+					"type": "image",
+					"name": "Mapa ilustrativo da Pata & Focinho.png",
+					"src": "imagens/Mapa ilustrativo da Pata & Focinho.png",
+					"fit": "cover",
+					"x": 222,
+					"y": 1817,
+					"w": 948,
+					"h": 533,
+					"radius": 50,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "yamrrlx",
+					"type": "text",
+					"name": "Texto 9",
+					"text": "Localização",
+					"x": 1054,
+					"y": 2536,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Poppins",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "vopvaww",
+					"type": "text",
+					"name": "Texto 9 (cópia)",
+					"text": "Nossos profissionais",
+					"x": 1056,
+					"y": 2623,
+					"w": 270,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Poppins",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "0nl2kv2",
+					"type": "text",
+					"name": "Texto 9 (cópia) (cópia)",
+					"text": "A melhor da região",
+					"x": 1056,
+					"y": 2703,
+					"w": 270,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Poppins",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -482,6 +862,85 @@
 			"fills": [
 				{
 					"id": "legacy-fill-jaufr4k",
+					"type": "solid",
+					"color": "#befee0",
+					"opacity": 1,
+					"visible": true,
+					"blend": ""
+				}
+			]
+		},
+		{
+			"id": "6l1tefw",
+			"type": "frame",
+			"name": "Tela 2 (Desktop)",
+			"preset": "custom",
+			"x": 1954,
+			"y": 279,
+			"w": 1440,
+			"h": 1171,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "xszgqjd",
+					"type": "text",
+					"name": "Texto 12",
+					"text": "Cadastre-se",
+					"x": 2446,
+					"y": 329,
+					"w": 448,
+					"h": 87,
+					"fontSize": 70,
+					"fontWeight": 700,
+					"fontFamily": "Inter",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {},
+			"fills": [
+				{
+					"id": "legacy-fill-6l1tefw",
 					"type": "solid",
 					"color": "#befee0",
 					"opacity": 1,
