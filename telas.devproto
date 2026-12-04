@@ -1,0 +1,494 @@
+{
+	"version": 1,
+	"nodes": [
+		{
+			"id": "jaufr4k",
+			"type": "frame",
+			"name": "Tela 1 (Desktop)",
+			"preset": "custom",
+			"x": -30,
+			"y": 34,
+			"w": 1440,
+			"h": 1613,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "zlmjfgb",
+					"type": "rect",
+					"name": "Retângulo 2",
+					"x": -58,
+					"y": 41,
+					"w": 1495,
+					"h": 760,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-zlmjfgb",
+							"type": "solid",
+							"color": "#008044",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "nqmbo5q",
+					"type": "rect",
+					"name": "Retângulo 1",
+					"x": 9,
+					"y": 73,
+					"w": 1362,
+					"h": 140,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 80,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-nqmbo5q",
+							"type": "solid",
+							"color": "#4ce19b",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "w3e7vc9",
+					"type": "rect",
+					"name": "Retângulo 3",
+					"x": -17,
+					"y": 896,
+					"w": 459,
+					"h": 712,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 50,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "x724chs",
+					"type": "rect",
+					"name": "Retângulo 3 (cópia)",
+					"x": 463,
+					"y": 896,
+					"w": 459,
+					"h": 712,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 50,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "lv2789e",
+					"type": "rect",
+					"name": "Retângulo 3 (cópia) (cópia)",
+					"x": 933,
+					"y": 896,
+					"w": 459,
+					"h": 712,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 50,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "hdfofhu",
+					"type": "image",
+					"name": "Logo de clínica veterinária Pata & Focinho.png",
+					"src": "imagens/Logo de clínica veterinária Pata & Focinho.png",
+					"fit": "cover",
+					"x": 57,
+					"y": 93,
+					"w": 112,
+					"h": 102,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "kdpcf5k",
+					"type": "text",
+					"name": "Texto 1",
+					"text": "Profissionais",
+					"x": 811,
+					"y": 123,
+					"w": 166,
+					"h": 40,
+					"fontSize": 25,
+					"fontWeight": 400,
+					"fontFamily": "Poppins",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "a4jymjv",
+					"type": "text",
+					"name": "Texto 1 (cópia)",
+					"text": "Agendar horário",
+					"x": 1029,
+					"y": 121,
+					"w": 215,
+					"h": 40,
+					"fontSize": 25,
+					"fontWeight": 400,
+					"fontFamily": "Poppins",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "fe8igba",
+					"type": "image",
+					"name": "Veterinária sorridente em clínica acolhedora-3.png",
+					"src": "imagens/Veterinária sorridente em clínica acolhedora-3.png",
+					"fit": "cover",
+					"x": 531,
+					"y": 955,
+					"w": 320,
+					"h": 400,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "vps8rdd",
+					"type": "image",
+					"name": "Veterinário sorridente em clínica acolhedora-2.png",
+					"src": "imagens/Veterinário sorridente em clínica acolhedora-2.png",
+					"fit": "cover",
+					"x": 54,
+					"y": 963,
+					"w": 320,
+					"h": 400,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "5tmuc6n",
+					"type": "image",
+					"name": "Veterinário sorridente em clínica acolhedora-1.png",
+					"src": "imagens/Veterinário sorridente em clínica acolhedora-1.png",
+					"fit": "cover",
+					"x": 997,
+					"y": 952,
+					"w": 320,
+					"h": 400,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "bensmlm",
+					"type": "image",
+					"name": "Golden retriever em fundo transparente.png",
+					"src": "imagens/Golden retriever em fundo transparente.png",
+					"fit": "cover",
+					"x": 300,
+					"y": 216,
+					"w": 1113,
+					"h": 582,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "xqxbweq",
+					"type": "text",
+					"name": "Texto 3",
+					"text": "Confie na melhor cliníca veteninária da região para tratar seu pet",
+					"x": 35,
+					"y": 324,
+					"w": 885,
+					"h": 276,
+					"fontSize": 70,
+					"fontWeight": 700,
+					"fontFamily": "Poppins",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {
+						"blur": 0
+					}
+				},
+				{
+					"id": "vg8gluv",
+					"type": "text",
+					"name": "Texto 3 (cópia)",
+					"text": "Confie na melhor cliníca veteninária da região para tratar seu pet",
+					"x": 35,
+					"y": 324,
+					"w": 885,
+					"h": 276,
+					"fontSize": 70,
+					"fontWeight": 700,
+					"fontFamily": "Poppins",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {
+						"blur": 35
+					}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {},
+			"fills": [
+				{
+					"id": "legacy-fill-jaufr4k",
+					"type": "solid",
+					"color": "#befee0",
+					"opacity": 1,
+					"visible": true,
+					"blend": ""
+				}
+			]
+		}
+	]
+}
